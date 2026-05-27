@@ -1,6 +1,6 @@
-﻿using System;
+using System;
 
-namespace calc
+namespace SimpleCalc
 {
     class Program
     {
@@ -9,6 +9,7 @@ namespace calc
             while (true)
             {
                 Console.Clear();
+                Console.WriteLine("=== КАЛЬКУЛЯТОР ДЛЯ ЛАБОРАТОРНОЙ ===");
                 Console.WriteLine("Доступные действия: +, -, *, /, 0 (выход)");
                 Console.Write("Выберите знак операции: ");
                 string action = Console.ReadLine();
@@ -29,16 +30,16 @@ namespace calc
                 double num2 = double.Parse(Console.ReadLine());
 
                 Console.Write("Результат: ");
-                if (action == "+") Console.WriteLine(num1 + num2); //сложение
-                if (action == "-") Console.WriteLine(num1 - num2);  
-                if (action == "*") Console.WriteLine(num1 * num2);
+                if (action == "+") Console.WriteLine($"{num1} + {num2} = {num1 + num2}");
+                if (action == "-") Console.WriteLine($"{num1} - {num2} = {num1 - num2}");
+                if (action == "*") Console.WriteLine($"{num1} * {num2} = {num1 * num2}");
                 if (action == "/")
                 {
                     if (num2 == 0) Console.WriteLine("Ошибка! Деление на ноль.");
-                    else Console.WriteLine(num1 / num2);
+                    else Console.WriteLine($"{num1} / {num2} = {num1 / num2}");
                 }
 
-                Console.WriteLine("Нажмите Enter для продолжения...");
+                Console.WriteLine("\nНажмите Enter для продолжения...");
                 Console.ReadLine();
             }
         }
