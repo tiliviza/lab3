@@ -30,7 +30,7 @@ namespace calc
 
                 Console.Write("Результат: ");
                 if (action == "+") Console.WriteLine(num1 + num2); //сложение
-                if (action == "-") Console.WriteLine(num1 - num2);
+                if (action == "-") Console.WriteLine(num1 - num2);  
                 if (action == "*") Console.WriteLine(num1 * num2);
                 if (action == "/")
                 {
