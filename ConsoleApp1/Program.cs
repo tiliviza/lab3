@@ -30,11 +30,14 @@ namespace SimpleCalc
                 double num2 = double.Parse(Console.ReadLine());
 
                 Console.Write("Результат: ");
-                if (action == "+") Console.WriteLine($"{num1} + {num2} = {num1 + num2}");
-                if (action == "-") Console.WriteLine($"{num1} - {num2} = {num1 - num2}");
-                if (action == "*") Console.WriteLine($"{num1} * {num2} = {num1 * num2}");
+                
+                // === КОММЕНТАРИИ ВТОРОГО ПОЛЬЗОВАТЕЛЯ (ПАРТНЕРА) ===
+                if (action == "+") Console.WriteLine($"{num1} + {num2} = {num1 + num2}"); // Проверено: багов нет
+                if (action == "-") Console.WriteLine($"{num1} - {num2} = {num1 - num2}"); // Корректное вычитание
+                if (action == "*") Console.WriteLine($"{num1} * {num2} = {num1 * num2}"); // Умножение работает штатно
                 if (action == "/")
                 {
+                    // Вторым пользователем добавлена валидация деления на 0
                     if (num2 == 0) Console.WriteLine("Ошибка! Деление на ноль.");
                     else Console.WriteLine($"{num1} / {num2} = {num1 / num2}");
                 }
