@@ -30,8 +30,8 @@ namespace calc
 
                 Console.Write("Результат: ");
                 if (action == "+") Console.WriteLine(num1 + num2); //сложение
-                if (action == "-") Console.WriteLine(num1 - num2);
-                if (action == "*") Console.WriteLine(num1 * num2);
+                if (action == "-") Console.WriteLine(num1 - num2); //вычитание
+                if (action == "*") Console.WriteLine(num1 * num2); //умножение
                 if (action == "/")
                 {
                     if (num2 == 0) Console.WriteLine("Ошибка! Деление на ноль.");
