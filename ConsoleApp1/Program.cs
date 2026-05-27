@@ -9,7 +9,7 @@ namespace SimpleCalc
             while (true)
             {
                 Console.Clear();
-                Console.WriteLine("=== КАЛЬКУЛЯТОР ДЛЯ ЛАБОРАТОРНОЙ ===");
+
                 Console.WriteLine("Доступные действия: +, -, *, /, 0 (выход)");
                 Console.Write("Выберите знак операции: ");
                 string action = Console.ReadLine();
