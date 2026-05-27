@@ -32,7 +32,7 @@ namespace calc
                 if (action == "+") Console.WriteLine(num1 + num2); //сложение
                 if (action == "-") Console.WriteLine(num1 - num2); //вычитание
                 if (action == "*") Console.WriteLine(num1 * num2); //умножение
-                if (action == "/")
+                if (action == "/") //деление
                 {
                     if (num2 == 0) Console.WriteLine("Ошибка! Деление на ноль.");
                     else Console.WriteLine(num1 / num2);
